@@ -1,0 +1,42 @@
+th{
+ font-family: "Arial, Helvetica, serif";
+ color: #00ff00;
+ text-align: center;
+ background-color: #9999ff;
+ border-style: solid;
+ padding: 20px;
+} 
+td.time{
+ font-family: "Times New Roman, Times, serif";
+ color:#ff00ff;
+ text-align:center;
+ background-color:#ffff70 ;
+ border-style: solid;
+ padding: 10px;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #aa00ff;
+  text-align: center;
+  margin-bottom: 25px;
+}
+td {
+  font-family: "Arial", sans-serif;
+  font-size: 15px;
+  padding: 5px 5px;
+  border: 2px solid #aa00ff;
+  text-align: center;
+}
+a:link {
+  color: #0000ff;
+}
+a:visited {
+  color: #0000ff;
+}
+a:active {
+  color: #ff0000;
+}
+a:hover {
+  color: #ff8f00;
+  cursor: pointer;
+}
